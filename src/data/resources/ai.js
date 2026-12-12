@@ -3,6 +3,15 @@ import { defineCategoryResources } from "./define-category-resources.js";
 
 export const aiResources = defineCategoryResources(CATEGORY_ID.AI, [
 {
+    id: "ai-chatgpt-daily-configuration",
+    title: "Configuracion de ChatGPT para uso diario",
+    description: "Personalidad directa e instrucciones personalizadas para respuestas criticas, claras y honestas.",
+    group: "Configuraciones de ChatGPT",
+    type: RESOURCE_TYPE.ARTICLE,
+    contentPath: "src/content/knowledge/chatgpt-configuraciones.html",
+    tags: ["chatgpt", "configuracion", "instrucciones", "uso diario"],
+  },
+{
     id: "ia-guide",
     title: "Guia practica de desarrollo con IA",
     description: "Curso interno sobre prompts, seguridad, agentes, contexto, SDD, multiagentes y enlaces comentados.",
