@@ -12,6 +12,17 @@ export const windowsResources = defineCategoryResources(CATEGORY_ID.WINDOWS, [
     commands: ["Windows + R", "mdsched.exe"],
   },
 {
+    id: "win-system-diagnostics-report",
+    title: "Generar informe de diagnostico del sistema",
+    description: "Crear un informe de Windows con avisos sobre rendimiento, controladores, servicios y configuracion del equipo.",
+    group: "Diagnostico",
+    type: RESOURCE_TYPE.COMMAND,
+    tags: ["rendimiento", "fallos", "errores", "diagnostico", "windows"],
+    commands: ["CMD", "perfmon /report"],
+    detailsHtml: `<p>Abre el <strong>Simbolo del sistema</strong>, ejecuta el comando y espera aproximadamente un minuto mientras Windows recopila los datos.</p>
+      <p>Al terminar se abre un informe con el estado del sistema, advertencias de rendimiento y problemas que pueden estar relacionados con controladores, servicios o la configuracion. Sirve para detectar indicios de fallos, pero no los corrige automaticamente.</p>`,
+  },
+{
     id: "win-reliability-monitor",
     title: "Ver el historial de confiabilidad",
     description: "Consultar por dias los fallos de aplicaciones, Windows y hardware registrados en el equipo.",
